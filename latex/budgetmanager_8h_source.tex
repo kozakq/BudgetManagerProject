@@ -1,0 +1,50 @@
+\doxysection{budgetmanager.\+h}
+\hypertarget{budgetmanager_8h_source}{}\label{budgetmanager_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ BUDGETMANAGER\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ BUDGETMANAGER\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <QMainWindow>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}datastore.h"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}transactionmodel.h"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}chartmanager.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ QT\_BEGIN\_NAMESPACE}
+\DoxyCodeLine{00010\ \textcolor{keyword}{namespace\ }Ui\ \{\ \textcolor{keyword}{class\ }BudgetManager;\ \}}
+\DoxyCodeLine{00011\ QT\_END\_NAMESPACE}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }BudgetManager\ :\ \textcolor{keyword}{public}\ QMainWindow}
+\DoxyCodeLine{00014\ \{}
+\DoxyCodeLine{00015\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{explicit}\ BudgetManager(QWidget\ *parent\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00019\ \ \ \ \ QString\ chooseCategory(\textcolor{keyword}{const}\ QString\&\ current\ =\ \textcolor{stringliteral}{"{}"{}});}
+\DoxyCodeLine{00020\ \ \ \ \ \string~BudgetManager();}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{private}\ slots:}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{void}\ onSetBudget();}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{void}\ onAddExpense();}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ onEditExpense();}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{void}\ onDeleteExpense();}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{void}\ loadData();}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ saveData()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00032\ \ \ \ \ Ui::BudgetManager\ *ui;}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \ \ \ \ \mbox{\hyperlink{class_data_store}{DataStore}}\ store;}
+\DoxyCodeLine{00035\ \ \ \ \ \mbox{\hyperlink{class_transaction_model}{TransactionModel}}*\ model;}
+\DoxyCodeLine{00036\ \ \ \ \ \mbox{\hyperlink{class_chart_manager}{ChartManager}}*\ chart;}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{double}\ monthlyBudget\ =\ 0.0;}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{double}\ totalSpent()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{void}\ refreshUI();}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ BUDGETMANAGER\_H}}
+
+\end{DoxyCode}

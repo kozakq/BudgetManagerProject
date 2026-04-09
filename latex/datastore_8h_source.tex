@@ -1,0 +1,22 @@
+\doxysection{datastore.\+h}
+\hypertarget{datastore_8h_source}{}\label{datastore_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ DATASTORE\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ DATASTORE\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}transaction.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <QVector>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_data_store}{DataStore}}}
+\DoxyCodeLine{00008\ \{}
+\DoxyCodeLine{00009\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keywordtype}{void}\ add(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_transaction}{Transaction}}\&\ t)\ \ \ \ \ \ \{\ items.append(t);\ \}}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordtype}{void}\ update(\textcolor{keywordtype}{int}\ idx,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{class_transaction}{Transaction}}\&\ t)\ \{\ \textcolor{keywordflow}{if}\ (idx\ >=\ 0\ \&\&\ idx\ <\ items.size())\ items[idx]\ =\ t;\ \}}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordtype}{void}\ remove(\textcolor{keywordtype}{int}\ idx)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \textcolor{keywordflow}{if}\ (idx\ >=\ 0\ \&\&\ idx\ <\ items.size())\ items.removeAt(idx);\ \}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \ \ \ \ QVector<Transaction>\ items;}
+\DoxyCodeLine{00015\ \};}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ DATASTORE\_H}}
+
+\end{DoxyCode}

@@ -1,0 +1,34 @@
+\doxysection{transactionmodel.\+h}
+\hypertarget{transactionmodel_8h_source}{}\label{transactionmodel_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ TRANSACTIONMODEL\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ TRANSACTIONMODEL\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <QTableWidget>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}datastore.h"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }TransactionModel}
+\DoxyCodeLine{00008\ \{}
+\DoxyCodeLine{00009\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{comment}{//\ constructor:\ table\ is\ owned\ by\ the\ UI,\ store\ is\ owned\ by\ caller\ (BudgetManager)}}
+\DoxyCodeLine{00011\ \ \ \ \ TransactionModel(QTableWidget*\ table,\ \mbox{\hyperlink{class_data_store}{DataStore}}*\ store,\ \textcolor{keywordtype}{double}*\ monthlyBudget);}
+\DoxyCodeLine{00012\ \ \ \ \ \string~TransactionModel();}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{comment}{//\ Refresh\ table\ widget\ contents}}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{void}\ refresh();}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{comment}{//\ Clear\ table}}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{void}\ clear();}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{comment}{//\ number\ of\ rows\ currently\ represented}}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{int}\ rowCount()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00024\ \ \ \ \ QTableWidget*\ m\_table;}
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{class_data_store}{DataStore}}*\ m\_store;}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{double}*\ m\_monthlyBudget;}
+\DoxyCodeLine{00027\ \};}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ TRANSACTIONMODEL\_H}}
+
+\end{DoxyCode}
